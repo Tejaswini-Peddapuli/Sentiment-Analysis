@@ -42,7 +42,7 @@ It uses the Twitter US Airline Sentiment dataset to train a Logistic Regression 
 
 1. Clone the repository:
 
-   git clone https://github.com/tejaswinipeddapuli/Sentiment-Analysis.git
+   git clone https://github.com/Tejaswini-Peddapuli/Sentiment-Analysis.git
 
 2. Navigate to the project folder:
 
